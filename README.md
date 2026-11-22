@@ -6,7 +6,9 @@
 > - **[Interactive RPD Matcher & Full Directory](https://findaitier.com/)** — Filter by daily request volume, tool calling, and card-free access
 > - **[No-Credit-Card APIs Only](https://findaitier.com/?filter=no-card)** — 8 providers that do not require a payment card
 > - **[No-Training / Privacy-Safe APIs Only](https://findaitier.com/?filter=privacy-safe)** — Providers that do not train on free-tier API prompts
-> - **[OpenCode Free Models & `opencode.json` Generator](https://findaitier.com/opencode-free-models/)** — One-click BYOK fallback config for OpenCode & Coding Agents
+> - **[Claude Code Free API & `ANTHROPIC_BASE_URL` Generator](https://findaitier.com/claude-code-free-api/)** — Zero-proxy OpenRouter setup + multi-provider LiteLLM fallback YAML
+> - **[OpenCode Free Models & `opencode.json` Generator](https://findaitier.com/opencode-free-models/)** — One-click BYOK fallback config for OpenCode
+> - **[Cline, Roo Code & Kilo Code Free Models](https://findaitier.com/cline-free-models/)** — Context window, 8K TPM gotchas, and Base URL configurator
 > - **[Free AI & Cloud Credits for Students](https://findaitier.com/free-ai-for-students/)** — `.edu`, GitHub Student Pack, and auto-renew warnings
 
 *Last verified: 2026-11-22 · Structured JSON datasets included in [`data/providers.json`](data/providers.json) and [`data/opencode.json`](data/opencode.json).*

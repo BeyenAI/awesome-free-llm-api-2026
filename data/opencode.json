@@ -1,0 +1,65 @@
+{
+  "lastUpdated": "2026-11-19",
+  "zenRules": {
+    "title": "OpenCode Zen Built-in Free Tier Rules (v2+)",
+    "summary": "OpenCode includes built-in free models via OpenCode Zen (`opencode.ai/docs/zen`), but enforces dynamic global account/IP rate limiters.",
+    "bulletPoints": [
+      "Unpublished Dynamic Caps: Roughly ~200 requests per multi-hour window depending on server load.",
+      "Global Lockout: Hitting 'Free usage limit reached' locks out ALL built-in Zen free models simultaneously on your account/IP.",
+      "OpenCode Client Only: Built-in Zen free models reject requests sent from outside the official OpenCode v2+ client.",
+      "How to Bypass the Lockout for $0: Connect your own free external API keys (BYOK) from Google AI Studio, Groq, OpenRouter (:free), or Mistral in `opencode.json` below."
+    ]
+  },
+  "byokProviders": [
+    {
+      "id": "google",
+      "name": "Google AI Studio (Gemini 2.5 Flash)",
+      "envKey": "GEMINI_API_KEY",
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai/",
+      "modelId": "gemini-2.5-flash",
+      "limits": "10 RPM · 500 RPD · 250K TPM (No Credit Card)",
+      "toolCalling": true,
+      "recommendedFor": "Best all-around free Coding Agent fallback with 1M context window"
+    },
+    {
+      "id": "groq",
+      "name": "Groq Cloud (GPT-OSS-120B / Qwen)",
+      "envKey": "GROQ_API_KEY",
+      "baseUrl": "https://api.groq.com/openai/v1",
+      "modelId": "openai/gpt-oss-120b",
+      "limits": "30 RPM · 1,000 RPD · 200K TPD (No Credit Card)",
+      "toolCalling": true,
+      "recommendedFor": "Ultra-fast token generation for quick edits & shell commands"
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter (:free Models)",
+      "envKey": "OPENROUTER_API_KEY",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "modelId": "deepseek/deepseek-r1:free",
+      "limits": "20 RPM · 50 RPD ($0 balance) or 1,000 RPD ($10 lifetime balance)",
+      "toolCalling": true,
+      "recommendedFor": "Access to DeepSeek R1 & Qwen3 235B `:free` endpoints"
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral La Plateforme (Codestral Free)",
+      "envKey": "MISTRAL_API_KEY",
+      "baseUrl": "https://api.mistral.ai/v1",
+      "modelId": "codestral-latest",
+      "limits": "1 RPS (~60 RPM) · Experiment Plan (Phone verified, No Card)",
+      "toolCalling": true,
+      "recommendedFor": "Dedicated code generation model (`codestral-latest`) at $0"
+    },
+    {
+      "id": "sambanova",
+      "name": "SambaNova Cloud (Llama 3.3 70B / DeepSeek V3.1)",
+      "envKey": "SAMBANOVA_API_KEY",
+      "baseUrl": "https://api.sambanova.ai/v1",
+      "modelId": "Meta-Llama-3.3-70B-Instruct",
+      "limits": "20 RPM · 20 RPD · 200K TPD (No Card)",
+      "toolCalling": true,
+      "recommendedFor": "Zero-data-retention backup for complex reasoning prompts"
+    }
+  ]
+}

@@ -9,7 +9,7 @@
 > - **[OpenCode Free Models & `opencode.json` Generator](https://findaitier.com/opencode-free-models/)** — One-click BYOK fallback config for OpenCode & Coding Agents
 > - **[Free AI & Cloud Credits for Students](https://findaitier.com/free-ai-for-students/)** — `.edu`, GitHub Student Pack, and auto-renew warnings
 
-*Last verified: 2026-11-19 · Structured JSON datasets included in [`data/providers.json`](data/providers.json) and [`data/opencode.json`](data/opencode.json).*
+*Last verified: 2026-11-22 · Structured JSON datasets included in [`data/providers.json`](data/providers.json) and [`data/opencode.json`](data/opencode.json).*
 
 ---
 
@@ -17,13 +17,13 @@
 
 | Provider | Free Tier Type | Rate Limits (Verified Nov 2026) | Phone SMS? | Trains on Free Prompts? | OpenAI-Compatible Base URL | Docs |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Google AI Studio (Gemini)** | Permanent Daily Quota | `10 RPM · 500 RPD · 250K TPM` (Flash) / `2–5 RPM · 25–100 RPD` (Pro) | No | **Yes** (Unpaid tier outside EEA/UK/CH) | `https://generativelanguage.googleapis.com/v1beta/openai/` | [Docs](https://ai.google.dev/gemini-api/docs/rate-limits) |
-| **Groq Cloud** | Permanent Daily Quota | `30 RPM · 1,000 RPD · 8K TPM · 200K TPD` (Open models) | No | **No** | `https://api.groq.com/openai/v1` | [Docs](https://console.groq.com/docs/rate-limits) |
-| **OpenRouter (`:free`)** | Permanent Daily Quota | `20 RPM · 50 RPD` ($0 balance) or `1,000 RPD` ($10 lifetime top-up) | No | **Varies** (Many `:free` upstream providers log prompts) | `https://openrouter.ai/api/v1` | [Docs](https://openrouter.ai/docs/api-reference/limits) |
-| **Cloudflare Workers AI** | Permanent Daily Compute | `10,000 Neurons/day` (~150–400 LLM calls/day, resets 00:00 UTC) | No | **No** | `https://api.cloudflare.com/client/v4/accounts/{ACCOUNT_ID}/ai/v1` | [Docs](https://developers.cloudflare.com/workers-ai/platform/pricing/) |
-| **Mistral La Plateforme** | Permanent Experiment Tier | `1 RPS (~60 RPM)` · Evaluation TPM/Monthly Token Pool | **Yes** | **Yes** (Free Experiment tier) | `https://api.mistral.ai/v1` | [Docs](https://docs.mistral.ai/getting-started/Quickstart/) |
+| **Google AI Studio (Gemini)** | Permanent Daily Quota | Free tier on `gemini-4-hydrogen`, `gemini-3.8-flash`, `gemini-3.5-flash-lite` (per-project RPM/TPM/RPD in AI Studio) | No | **Yes** (Unpaid tier outside EEA/UK/CH) | `https://generativelanguage.googleapis.com/v1beta/openai/` | [Docs](https://ai.google.dev/gemini-api/docs/rate-limits) |
+| **Groq Cloud** | Permanent Daily Quota | `30 RPM · 1,000 RPD · 8K TPM · 200K TPD` (`openai/gpt-oss-120b`, `openai/gpt-oss-20b`, `qwen/qwen3.8-27b`) | No | **No** | `https://api.groq.com/openai/v1` | [Docs](https://console.groq.com/docs/rate-limits) |
+| **OpenRouter (`:free`)** | Permanent Daily Quota | `20 RPM · 50 RPD` (`<10` credits purchased all time) or `1,000 RPD` (`>=10` credits purchased all time) | No | **Varies** (Many `:free` upstream providers log prompts) | `https://openrouter.ai/api/v1` | [Docs](https://openrouter.ai/docs/api-reference/limits) |
+| **Cloudflare Workers AI** | Permanent Daily Compute | `10,000 Neurons/day` on Workers Free (resets 00:00 UTC) | No | **No** | `https://api.cloudflare.com/client/v4/accounts/{ACCOUNT_ID}/ai/v1` | [Docs](https://developers.cloudflare.com/workers-ai/platform/pricing/) |
+| **Mistral La Plateforme** | Permanent Experiment Tier | `1 RPS (~60 RPM)` · Evaluation TPM/Monthly Token Pool | **Yes** | **Yes** (Free Experiment tier) | `https://api.mistral.ai/v1` | [Docs](https://docs.mistral.ai/studio/models/usage-limits) |
 | **Cohere (Trial Key)** | Permanent Monthly Trial | `20 RPM` (Chat) · `1,000 calls/month` total (non-commercial) | No | Non-commercial eval | `https://api.cohere.ai/compatibility/v1` | [Docs](https://docs.cohere.com/docs/rate-limits) |
-| **SambaNova Cloud** | Permanent Daily Quota | `20 RPM · 20 RPD · 200K TPD` (No card linked) | No | **No** (Zero data retention) | `https://api.sambanova.ai/v1` | [Docs](https://docs.sambanova.ai/cloud/docs/get-started/rate-limits) |
+| **SambaNova Cloud** | Permanent Daily Quota | `20 RPM · 20 RPD · 200K TPD` (`gpt-oss-120b`, `gemma-4-31B-it`) | No | **No** (Zero data retention) | `https://api.sambanova.ai/v1` | [Docs](https://docs.sambanova.ai/docs/en/models/rate-limits) |
 | **NVIDIA NIM** | One-Time Starter Credits | `1,000 Starter Credits` · `~40 RPM` prototyping cap | **Yes** | **No** | `https://integrate.api.nvidia.com/v1` | [Docs](https://build.nvidia.com/) |
 
 > Need to filter only **no-training** or **tool-calling** endpoints? Use the **[Privacy-Safe Filter](https://findaitier.com/?filter=privacy-safe)** or **[No-Card Filter](https://findaitier.com/?filter=no-card)**.

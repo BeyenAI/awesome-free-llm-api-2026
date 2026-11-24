@@ -4,7 +4,7 @@
     "title": "OpenCode Zen / Console Free Tier Rules (v2+)",
     "summary": "OpenCode includes limited-time free models via OpenCode Console/Zen (`opencode.ai/docs/zen`), plus global rate limits.",
     "bulletPoints": [
-      "Limited-Time Free Catalog: Models such as DeepSeek V4.1 Flash Free, MiMo-V2.6-Flash Free, Nemotron 3.5 Lightning Free, Nemotron 3.5 Super VL Free, Flint 40B Free, and LongCat 2.5 Free (100 RPD).",
+      "Limited-Time Free Catalog: Models such as DeepSeek V4.1 Flash Free, MiMo-V2.6-Flash Free, Nemotron 3.5 Lightning Free, Nemotron 3.5 Super VL Free, Flint 40B Free, Beam Free, and Hy4 flash Free (LongCat-2.0 deprecated Nov 22, 2026).",
       "Global Lockout: Hitting 'Free usage limit reached' locks out built-in free models simultaneously on your account/IP.",
       "OpenCode Client Only: Built-in free models reject requests sent from outside the official OpenCode client.",
       "How to Bypass the Lockout for $0: Connect your own free external API keys (BYOK) from Google AI Studio, Groq, OpenRouter (:free), Mistral, or SambaNova in `opencode.json` below."
@@ -39,7 +39,7 @@
       "modelId": "google/gemma-4-31b-it:free",
       "limits": "20 RPM · 50 RPD (<10 credits purchased) or 1,000 RPD (>=10 credits purchased)",
       "toolCalling": true,
-      "recommendedFor": "Access to Gemma 4, Nemotron 3 Ultra & 11 `:free` endpoints"
+      "recommendedFor": "Access to Gemma 4, Nemotron 3 Ultra & 11 :free endpoints"
     },
     {
       "id": "mistral",
@@ -49,7 +49,7 @@
       "modelId": "codestral-latest",
       "limits": "1 RPS (~60 RPM) · Experiment Plan (Phone verified, No Card)",
       "toolCalling": true,
-      "recommendedFor": "Dedicated code generation model (`codestral-latest`) at $0"
+      "recommendedFor": "Dedicated code generation model (codestral-latest) at $0"
     },
     {
       "id": "sambanova",

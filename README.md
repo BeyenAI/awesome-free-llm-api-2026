@@ -10,6 +10,16 @@
 > - **[OpenCode Free Models & `opencode.json` Generator](https://findaitier.com/opencode-free-models/)** — One-click BYOK fallback config for OpenCode
 > - **[Cline, Roo Code & Kilo Code Free Models](https://findaitier.com/cline-free-models/)** — Context window, 8K TPM gotchas, and Base URL configurator
 > - **[Free AI & Cloud Credits for Students](https://findaitier.com/free-ai-for-students/)** — `.edu`, GitHub Student Pack, and auto-renew warnings
+>
+> **Pure-Frontend Coding Agent Config & Cost Tools (100% Browser-Local):**
+> - **[`AGENTS.md` Generator & Codex 32 KiB Linter](https://findaitier.com/agents-md-generator/)** — Auto-detect stack from `package.json` / `pyproject.toml` / `Cargo.toml` / `go.mod` and export monorepo `.zip`
+> - **[`SKILL.md` Builder & YAML Frontmatter Validator](https://findaitier.com/skill-md-generator/)** — Visual Agent Skills packager (`SKILL.md` + `scripts/` + `references/` `.zip`)
+> - **[`CLAUDE.md` Generator & 0–100 Auditor](https://findaitier.com/claude-md-generator/)** — `@path` imports, `CLAUDE.local.md` splitter, and deterministic instruction linter
+> - **[Cursor `.mdc` Rules Generator & `.cursorrules` Splitter](https://findaitier.com/cursor-rules-generator/)** — Migrate legacy `.cursorrules` to `.cursor/rules/*.mdc` with `globs` & `alwaysApply`
+> - **[Multi-Client MCP Config Generator (6 Clients)](https://findaitier.com/mcp-config-generator/)** — Convert across Claude Code/Desktop, VS Code `.vscode/mcp.json`, OpenAI Codex CLI TOML, Cursor, and Windsurf
+> - **[Claude Code Cost Calculator & Local JSONL Analyzer](https://findaitier.com/claude-code-cost-calculator/)** — API prompt-cache rates vs Pro `$20` / Max 5x `$100` / Max 20x `$200` + offline `~/.claude/projects/**/*.jsonl` parser
+> - **[`AGENTS.md` vs `CLAUDE.md` vs `.cursor/rules` Matrix & Converter](https://findaitier.com/agents-md-vs-claude-md/)** — 2026 spec comparison and bidirectional repo bundle exporter
+> - **[LLM & Agent Context (`/llms.txt`)](https://findaitier.com/llms.txt)** · **[Full Structured Markdown (`/llms-full.txt`)](https://findaitier.com/llms-full.txt)**
 
 *Last verified: 2026-11-22 · Structured JSON datasets included in [`data/providers.json`](data/providers.json) and [`data/opencode.json`](data/opencode.json).*
 
@@ -78,6 +88,20 @@ Generate a tailored config in seconds with the **[OpenCode Free Models Config Ge
 ## 4. Free AI & Cloud Credits for Students
 
 Looking for `.edu` / GitHub Student Pack / GPU notebook perks without surprise auto-charges? See the full audit at **[Free AI for Students](https://findaitier.com/free-ai-for-students/)** (including `no-card` and `no-student-id` filters).
+
+---
+
+## 5. Free Coding Agent Config Generators & Cost Tools (2026 Specs)
+
+| Tool | Target Spec / Client | Key Capability | Live Tool |
+| --- | --- | --- | --- |
+| **`AGENTS.md` Generator** | OpenAI Codex, Cursor, Cline, Roo Code, Windsurf | Parses `package.json`, `pyproject.toml`, `Cargo.toml`, `go.mod`; enforces 32 KiB Codex budget | [Open Tool](https://findaitier.com/agents-md-generator/) |
+| **`SKILL.md` Builder** | Claude Code, Codex, Antigravity Agent Skills | Validates YAML frontmatter (`name`, `description`) and exports `SKILL.md` `.zip` bundle | [Open Tool](https://findaitier.com/skill-md-generator/) |
+| **`CLAUDE.md` Auditor** | Claude Code (`CLAUDE.md` & `CLAUDE.local.md`) | Deterministic 0–100 score, `@path` import builder, and 1-click secret/filler sanitizer | [Open Tool](https://findaitier.com/claude-md-generator/) |
+| **Cursor `.mdc` Splitter** | Cursor IDE (`.cursor/rules/*.mdc`) | Splits monolithic `.cursorrules` into scoped `.mdc` files with YAML frontmatter | [Open Tool](https://findaitier.com/cursor-rules-generator/) |
+| **MCP Config Generator** | Claude Code/Desktop, VS Code, Codex CLI, Cursor, Windsurf | Converts between `mcpServers` JSON, VS Code `"servers"`/`"inputs"`, and Codex `[mcp_servers.*]` TOML | [Open Tool](https://findaitier.com/mcp-config-generator/) |
+| **Claude Code Cost Calculator** | Anthropic API vs Pro `$20` / Max 5x `$100` / Max 20x `$200` | Simulates prompt-cache read/write costs + 100% offline `~/.claude/projects/**/*.jsonl` analyzer | [Open Tool](https://findaitier.com/claude-code-cost-calculator/) |
+| **`AGENTS.md` vs `CLAUDE.md`** | Cross-Agent Spec Comparison & Converter | Side-by-side 2026 rule matrix and 1-click bidirectional repo `.zip` converter | [Open Tool](https://findaitier.com/agents-md-vs-claude-md/) |
 
 ---
 

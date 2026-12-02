@@ -21,7 +21,7 @@
 > - **[`AGENTS.md` vs `CLAUDE.md` vs `.cursor/rules` Matrix & Converter](https://findaitier.com/agents-md-vs-claude-md/)** — 2026 spec comparison and bidirectional repo bundle exporter
 > - **[LLM & Agent Context (`/llms.txt`)](https://findaitier.com/llms.txt)** · **[Full Structured Markdown (`/llms-full.txt`)](https://findaitier.com/llms-full.txt)**
 
-*Last verified: 2026-11-22 · Structured JSON datasets included in [`data/providers.json`](data/providers.json) and [`data/opencode.json`](data/opencode.json).*
+*Last verified: 2026-11-29 · Structured JSON datasets included in [`data/providers.json`](data/providers.json) and [`data/opencode.json`](data/opencode.json).*
 
 ---
 

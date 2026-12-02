@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-11-29",
   "zenRules": {
     "title": "OpenCode Zen / Console Free Tier Rules (v2+)",
     "summary": "OpenCode includes limited-time free models via OpenCode Console/Zen (`opencode.ai/docs/zen`), plus global rate limits.",
@@ -39,7 +39,7 @@
       "modelId": "google/gemma-4-31b-it:free",
       "limits": "20 RPM · 50 RPD (<10 credits purchased) or 1,000 RPD (>=10 credits purchased)",
       "toolCalling": true,
-      "recommendedFor": "Access to Gemma 4, Nemotron 3 Ultra & 11 :free endpoints"
+      "recommendedFor": "Access to Gemma 4, Nemotron 3 Ultra & 10 :free endpoints"
     },
     {
       "id": "mistral",

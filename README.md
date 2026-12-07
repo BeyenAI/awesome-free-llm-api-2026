@@ -1,10 +1,10 @@
-# Awesome Free LLM APIs (Nov 2026 Verified)
+# Awesome Free LLM APIs (Dec 2026 Verified)
 
 > Audited reference of **active free LLM API tiers**, **data-training privacy rules**, **credit-card requirements**, and **2026 shutdowns/changes**.
 >
 > **Interactive Tools on [FindAITier](https://findaitier.com/):**
 > - **[Interactive RPD Matcher & Full Directory](https://findaitier.com/)** — Filter by daily request volume, tool calling, and card-free access
-> - **[No-Credit-Card APIs Only](https://findaitier.com/?filter=no-card)** — 8 providers that do not require a payment card
+> - **[No-Credit-Card APIs Only](https://findaitier.com/?filter=no-card)** — 7 providers that do not require a payment card
 > - **[No-Training / Privacy-Safe APIs Only](https://findaitier.com/?filter=privacy-safe)** — Providers that do not train on free-tier API prompts
 > - **[Claude Code Free API & `ANTHROPIC_BASE_URL` Generator](https://findaitier.com/claude-code-free-api/)** — Zero-proxy OpenRouter setup + multi-provider LiteLLM fallback YAML
 > - **[OpenCode Free Models & `opencode.json` Generator](https://findaitier.com/opencode-free-models/)** — One-click BYOK fallback config for OpenCode
@@ -21,19 +21,18 @@
 > - **[`AGENTS.md` vs `CLAUDE.md` vs `.cursor/rules` Matrix & Converter](https://findaitier.com/agents-md-vs-claude-md/)** — 2026 spec comparison and bidirectional repo bundle exporter
 > - **[LLM & Agent Context (`/llms.txt`)](https://findaitier.com/llms.txt)** · **[Full Structured Markdown (`/llms-full.txt`)](https://findaitier.com/llms-full.txt)**
 
-*Last verified: 2026-11-29 · Structured JSON datasets included in [`data/providers.json`](data/providers.json) and [`data/opencode.json`](data/opencode.json).*
+*Last verified: 2026-12-06 · Structured JSON datasets included in [`data/providers.json`](data/providers.json) and [`data/opencode.json`](data/opencode.json).*
 
 ---
 
 ## 1. Active Free LLM API Providers (No Credit Card)
 
-| Provider | Free Tier Type | Rate Limits (Verified Nov 2026) | Phone SMS? | Trains on Free Prompts? | OpenAI-Compatible Base URL | Docs |
+| Provider | Free Tier Type | Rate Limits (Verified Dec 2026) | Phone SMS? | Trains on Free Prompts? | OpenAI-Compatible Base URL | Docs |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Google AI Studio (Gemini)** | Permanent Daily Quota | Free tier on `gemini-4-hydrogen`, `gemini-3.8-flash`, `gemini-3.5-flash-lite` (per-project RPM/TPM/RPD in AI Studio) | No | **Yes** (Unpaid tier outside EEA/UK/CH) | `https://generativelanguage.googleapis.com/v1beta/openai/` | [Docs](https://ai.google.dev/gemini-api/docs/rate-limits) |
 | **Groq Cloud** | Permanent Daily Quota | `30 RPM · 1,000 RPD · 8K TPM · 200K TPD` (`openai/gpt-oss-120b`, `openai/gpt-oss-20b`, `qwen/qwen3.8-27b`) | No | **No** | `https://api.groq.com/openai/v1` | [Docs](https://console.groq.com/docs/rate-limits) |
 | **OpenRouter (`:free`)** | Permanent Daily Quota | `20 RPM · 50 RPD` (`<10` credits purchased all time) or `1,000 RPD` (`>=10` credits purchased all time) | No | **Varies** (Many `:free` upstream providers log prompts) | `https://openrouter.ai/api/v1` | [Docs](https://openrouter.ai/docs/api-reference/limits) |
 | **Cloudflare Workers AI** | Permanent Daily Compute | `10,000 Neurons/day` on Workers Free (resets 00:00 UTC) | No | **No** | `https://api.cloudflare.com/client/v4/accounts/{ACCOUNT_ID}/ai/v1` | [Docs](https://developers.cloudflare.com/workers-ai/platform/pricing/) |
-| **Mistral La Plateforme** | Permanent Experiment Tier | `1 RPS (~60 RPM)` · Evaluation TPM/Monthly Token Pool | **Yes** | **Yes** (Free Experiment tier) | `https://api.mistral.ai/v1` | [Docs](https://docs.mistral.ai/studio/models/usage-limits) |
 | **Cohere (Trial Key)** | Permanent Monthly Trial | `20 RPM` (Chat) · `1,000 calls/month` total (non-commercial) | No | Non-commercial eval | `https://api.cohere.ai/compatibility/v1` | [Docs](https://docs.cohere.com/docs/rate-limits) |
 | **SambaNova Cloud** | Permanent Daily Quota | `20 RPM · 20 RPD · 200K TPD` (`gpt-oss-120b`, `gemma-4-31B-it`) | No | **No** (Zero data retention) | `https://api.sambanova.ai/v1` | [Docs](https://docs.sambanova.ai/docs/en/models/rate-limits) |
 | **NVIDIA NIM** | One-Time Starter Credits | `1,000 Starter Credits` · `~40 RPM` prototyping cap | **Yes** | **No** | `https://integrate.api.nvidia.com/v1` | [Docs](https://build.nvidia.com/) |
@@ -46,8 +45,9 @@
 
 Many older blog posts and directories still list these as "card-free permanent free APIs"—all three changed in 2026:
 
-| Provider | Current Status (Nov 2026) | What Changed | Reference |
+| Provider | Current Status (Dec 2026) | What Changed | Reference |
 | --- | --- | --- | --- |
+| **Mistral La Plateforme** | **Free API Removed** | Free mode now covers Vibe & Studio only; API requests return `HTTP 402` (code `2314`) without prepaid credits or Pro/Education/Team. | [Mistral Docs](https://docs.mistral.ai/admin/billing-usage/usage-limits) |
 | **GitHub Models** | **Retired (July 30, 2026)** | Official playground, catalog, and `models.inference.ai.azure.com` free inference API permanently shut down. | [GitHub Docs](https://docs.github.com/en/github-models) |
 | **Hugging Face Inference Providers** | **Free Credits Removed** | `$0.10/month` free inference credit allocation removed for free accounts; requires prepaid balance or PRO (`$9/mo`). | [HF Pricing](https://huggingface.co/docs/inference-providers/pricing) |
 | **Cerebras Inference** | **Card-Gated Trial** | No longer offers a permanently card-free tier; requires a verified payment method for a 30-day `$5` trial (`5 RPM`). | [Cerebras Docs](https://inference-docs.cerebras.ai/) |

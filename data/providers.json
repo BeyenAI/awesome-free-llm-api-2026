@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-06",
   "providers": [
     {
       "id": "google-ai-studio",
@@ -26,7 +26,7 @@
       "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai/",
       "docsUrl": "https://ai.google.dev/gemini-api/docs/rate-limits",
       "claimUrl": "https://aistudio.google.com/",
-      "verifiedDate": "2026-11-29",
+      "verifiedDate": "2026-12-06",
       "sampleModel": "gemini-3.8-flash"
     },
     {
@@ -54,7 +54,7 @@
       "baseUrl": "https://api.groq.com/openai/v1",
       "docsUrl": "https://console.groq.com/docs/rate-limits",
       "claimUrl": "https://console.groq.com/keys",
-      "verifiedDate": "2026-11-29",
+      "verifiedDate": "2026-12-06",
       "sampleModel": "openai/gpt-oss-120b"
     },
     {
@@ -78,11 +78,11 @@
       ],
       "trainingPolicy": "Varies by upstream provider (Many :free providers log prompts)",
       "trainingSafe": false,
-      "catch": "Shared cap across 10 :free endpoints; a one-time 10-credit purchase raises the cap to 1,000 RPD.",
+      "catch": "Shared cap across 12 :free endpoints; a one-time 10-credit purchase raises the cap to 1,000 RPD.",
       "baseUrl": "https://openrouter.ai/api/v1",
       "docsUrl": "https://openrouter.ai/docs/api-reference/limits",
       "claimUrl": "https://openrouter.ai/models?q=:free",
-      "verifiedDate": "2026-11-29",
+      "verifiedDate": "2026-12-06",
       "sampleModel": "google/gemma-4-31b-it:free"
     },
     {
@@ -110,36 +110,34 @@
       "baseUrl": "https://api.cloudflare.com/client/v4/accounts/{ACCOUNT_ID}/ai/v1",
       "docsUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
       "claimUrl": "https://dash.cloudflare.com/",
-      "verifiedDate": "2026-11-29",
+      "verifiedDate": "2026-12-06",
       "sampleModel": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
     },
     {
       "id": "mistral-la-plateforme",
-      "name": "Mistral AI (Experiment)",
-      "type": "permanent-free",
-      "status": "active",
-      "creditCardRequired": false,
-      "phoneRequired": true,
-      "toolCalling": true,
+      "name": "Mistral La Plateforme (Free API Removed)",
+      "type": "retired",
+      "status": "retired",
+      "creditCardRequired": true,
+      "phoneRequired": false,
+      "toolCalling": false,
       "openaiCompatible": true,
-      "rpm": 60,
-      "rpd": 500,
-      "tpm": 100000,
-      "quotaSummary": "1 RPS (~60 RPM)",
-      "freeAllowanceType": "Monthly eval token pool",
+      "rpm": 0,
+      "rpd": 0,
+      "tpm": 0,
+      "quotaSummary": "$0 / No Free API Tier",
+      "freeAllowanceType": "Free mode is Vibe & Studio only",
       "topModels": [
-        "mistral-small-latest",
-        "codestral-latest",
-        "pixtral-12b-2409"
+        "Requires Pay-As-You-Go prepaid credits or Pro / Education / Team plan"
       ],
-      "trainingPolicy": "Used for model training on Free Experiment tier",
+      "trainingPolicy": "Free API tier discontinued (HTTP 402 code 2314)",
       "trainingSafe": false,
-      "catch": "Requires phone SMS verification; strictly throttled at 1 req/sec and prompts may train.",
+      "catch": "Free mode now covers Vibe and Studio only; API requests return HTTP 402 (code 2314) until prepaid credits or a paid plan are enabled.",
       "baseUrl": "https://api.mistral.ai/v1",
-      "docsUrl": "https://docs.mistral.ai/studio/models/usage-limits",
-      "claimUrl": "https://console.mistral.ai/",
-      "verifiedDate": "2026-11-29",
-      "sampleModel": "codestral-latest"
+      "docsUrl": "https://docs.mistral.ai/admin/billing-usage/usage-limits",
+      "claimUrl": "https://docs.mistral.ai/admin/billing-usage/usage-limits",
+      "verifiedDate": "2026-12-06",
+      "sampleModel": "none"
     },
     {
       "id": "cohere-trial",
@@ -166,7 +164,7 @@
       "baseUrl": "https://api.cohere.ai/compatibility/v1",
       "docsUrl": "https://docs.cohere.com/docs/rate-limits",
       "claimUrl": "https://dashboard.cohere.com/api-keys",
-      "verifiedDate": "2026-11-29",
+      "verifiedDate": "2026-12-06",
       "sampleModel": "command-a-03-2025"
     },
     {
@@ -193,7 +191,7 @@
       "baseUrl": "https://api.sambanova.ai/v1",
       "docsUrl": "https://docs.sambanova.ai/docs/en/models/rate-limits",
       "claimUrl": "https://cloud.sambanova.ai/",
-      "verifiedDate": "2026-11-29",
+      "verifiedDate": "2026-12-06",
       "sampleModel": "gpt-oss-120b"
     },
     {
@@ -221,7 +219,7 @@
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "docsUrl": "https://build.nvidia.com/",
       "claimUrl": "https://build.nvidia.com/explore/discover",
-      "verifiedDate": "2026-11-29",
+      "verifiedDate": "2026-12-06",
       "sampleModel": "meta/llama-3.3-70b-instruct"
     },
     {
@@ -248,7 +246,7 @@
       "baseUrl": "https://api.cerebras.ai/v1",
       "docsUrl": "https://inference-docs.cerebras.ai/",
       "claimUrl": "https://cloud.cerebras.ai/",
-      "verifiedDate": "2026-11-29",
+      "verifiedDate": "2026-12-06",
       "sampleModel": "gpt-oss-120b"
     },
     {
@@ -274,7 +272,7 @@
       "baseUrl": "https://models.inference.ai.azure.com (Deprecated)",
       "docsUrl": "https://docs.github.com/en/github-models",
       "claimUrl": "https://docs.github.com/en/github-models",
-      "verifiedDate": "2026-11-29",
+      "verifiedDate": "2026-12-06",
       "sampleModel": "none"
     },
     {
@@ -300,7 +298,7 @@
       "baseUrl": "https://router.huggingface.co/v1",
       "docsUrl": "https://huggingface.co/docs/inference-providers/pricing",
       "claimUrl": "https://huggingface.co/docs/inference-providers/pricing",
-      "verifiedDate": "2026-11-29",
+      "verifiedDate": "2026-12-06",
       "sampleModel": "none"
     }
   ]
